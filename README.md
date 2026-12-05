@@ -1,7 +1,7 @@
 ## Hi, I'm Aviv 👋
 
 **Security Researcher** focused on **Android malware analysis, reverse engineering and mobile security**.
-I take apart mobile apps (including Unity/IL2CPP builds), study how malware hides and talks home, and build tooling
+I take apart mobile apps, study how malware hides and talks home, and build tooling
 that makes that work faster, more and more of it with AI.
 
 ### Focus areas
